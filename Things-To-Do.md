@@ -1,3 +1,4 @@
+3/6 - Denise needs to find a hotel.
 
 
 ##2/3 Perfect Days in SA
