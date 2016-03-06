@@ -2,5 +2,5 @@
 
 ## [[Schedule]]
 
-## [[Things To Do]]
+## [[Things To Do in SA]]
 
